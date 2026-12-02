@@ -1,0 +1,44 @@
+{
+  "scope": "Fresh C_seed42 FP32 text encoding and complete validation-gallery ranks with saved frozen image features; no training or test evaluation.",
+  "timestamp_utc": "2026-12-02T08:07:56.911055+00:00",
+  "status": "passed",
+  "validation_images": 1014,
+  "validation_captions": 5070,
+  "new_training": false,
+  "new_test_evaluation": false,
+  "metrics": {
+    "I2T": {
+      "R@1": 84.81262327416174,
+      "R@5": 97.534516765286,
+      "R@10": 98.71794871794873,
+      "MedianRank": 1.0
+    },
+    "T2I": {
+      "R@1": 70.69033530571993,
+      "R@5": 90.72978303747534,
+      "R@10": 94.71400394477317,
+      "MedianRank": 1.0
+    },
+    "mR": 89.53320184089415
+  },
+  "expected_metrics": {
+    "I2T": {
+      "R@1": 84.81262327416174,
+      "R@5": 97.534516765286,
+      "R@10": 98.71794871794873,
+      "MedianRank": 1.0
+    },
+    "T2I": {
+      "R@1": 70.69033530571993,
+      "R@5": 90.72978303747534,
+      "R@10": 94.71400394477317,
+      "MedianRank": 1.0
+    },
+    "mR": 89.53320184089415
+  },
+  "max_absolute_metric_difference": 0.0,
+  "checkpoint_sha256": "00d13e2f24e55465bf4c6e21a869ea723975b922035d970d999ccc796e1a18e6",
+  "annotation_sha256": "db779ee2c5df40c25ff0eebeca464f6124b620cc4a9398650aea71fd1b53d4af",
+  "peak_gpu_allocated_gib": 1.3264155387878418,
+  "finished_utc": "2026-12-02T08:08:04.638505+00:00"
+}

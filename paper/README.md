@@ -1,23 +1,21 @@
-# Flickr30k 英文 IEEE 课程论文优化版
+# English IEEE Conference paper
 
-标题：Text-Side Low-Rank Adaptation of CLIP for Flickr30k Retrieval。
+**Text-Side Low-Rank Adaptation of CLIP for Flickr30k Retrieval**
 
-当前 main.pdf 共9页，正文8页、参考文献1页；5幅图、6张表、12条文献。使用未修改的官方IEEEtran conference类与bst。作者、院系、学校、邮箱仍在 author.tex 中保留待填。
+Mengxiao Liu (刘孟霄), School of Artificial Intelligence, Shandong University, Jinan, China. Email: 15646887208@163.com.
 
-## 编译
+`main.pdf` has 9 pages (8 body + 1 references), 5 figures, 6 tables and 12 references. It is byte-identical to the 2026-12-02 revision already compiled and visually inspected on all nine pages. The official IEEEtran conference class and bibliography style are retained. Author fields are complete.
 
-将本文件夹内容上传Overleaf，主文件设为main.tex，选择pdfLaTeX。也可在TeX Live/MiKTeX中依次运行pdflatex、bibtex、pdflatex、pdflatex。本次实际编译使用Tectonic0.17；未宣称本机另行运行过pdfLaTeX。无需GPU、模型权重或原始数据即可编译现有图表。标准模板未缩小字号或压缩页边距；正文浮动体在参考文献前清空。
+## Compile
 
-## 数值与证据
+Upload this folder to Overleaf, choose `main.tex` and pdfLaTeX. Alternatively run `pdflatex main`, `bibtex main`, `pdflatex main`, `pdflatex main`. The delivered PDF was actually compiled with Tectonic 0.17. Existing figures allow compilation without images, a model or a GPU.
 
-实际划分：29,000/1,014/1,000张图片，每图5句；并非将常见论文计数套到当前输入。训练组B为仅投影，C为手写文本Q/V LoRA与投影，r=8、alpha=8、五轮，三个配对种子。最终测试mR：A84.1267%，B87.8189±0.1407%，C89.2067±0.1106%；C−B配对增益1.3878±0.0741个百分点。所有±均为样本标准差，不是置信区间。没有r=4/16新结果。
+## Data and verification
 
-data保留原实验结果、30轮历史、秩数组、计时与理论算量。figures含论文实际插图与备选图；正文删除一幅重复的召回率图以减少冗余，原数据和图文件保留。表格由scripts/rebuild_tables.py生成；scripts/make_paper_figures.py可重绘；scripts/verify_paper.py核对保存数据与编译PDF。以上检查不执行新训练或测试推理。
+`data/` preserves the original formal-test values, all 30 epoch histories, ranks, timing details, and the later exact/perceptual image audit. `figures/` retains the five figures used by the manuscript as PDF and PNG. Unused optional figures were removed; original experiment notebook/archives remain available as described in the root manifest.
 
-## 代码及归档
+`python paper/scripts/rebuild_tables.py` reproduces the tables. `python paper/scripts/verify_paper.py` checks saved-data arithmetic and the compiled PDF; it also requires the newly generated `paper/main.log`. The build log is intentionally ignored by Git. Figure regeneration uses `make_paper_figures.py`; qualitative regeneration additionally needs the original photos. These scripts do not train a model.
 
-本仓库已将完整代码包解压至 ../code/，可直接查看Notebook和实验记录。训练、历史记录和恢复Notebook的具体入口及原实验归档SHA256见CODE_AND_ARTIFACT_AVAILABILITY.md。约102MiB实验权重归档是用户先前下载的原文件，不重复塞入此文档包。
+The manuscript discloses the identical training-image pair, bounded perceptual screen and reproducibility limits. A subsequent genuine GPU validation reproduces every C/seed42 validation metric with maximum difference 0.0; records are under repository `verification/kaggle/`. The manuscript's formal test values and trained states were not changed.
 
-## 提交前
-
-填写author.tex并重编译；亲自通读结果和失败解释。课程演示视频尚未生成；本仓库仅收录代码与研究材料。本优化使用Nature写作/润色/评审流程，最终版式仍为IEEE，不改投Nature期刊格式。
+See [availability](../CODE_AND_ARTIFACT_AVAILABILITY.md) and [public-input instructions](../docs/REPRODUCTION.md).

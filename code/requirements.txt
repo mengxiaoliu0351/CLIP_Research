@@ -12,3 +12,9 @@ pandas
 matplotlib
 tqdm
 ipython
+
+# Notebook schema/source evidence checks in tools/check_submission.py.
+nbformat==5.10.4
+
+# Post-experiment DCT/perceptual-hash data audit (not an original training dependency).
+scipy

@@ -1,0 +1,158 @@
+{
+  "scope": "Post-hoc saved-rank analysis, no training/inference; no new model selection.",
+  "groups": {
+    "A": {
+      "mR_mean": 84.12666666666667,
+      "mR_sample_sd": null
+    },
+    "B": {
+      "mR_mean": 87.81888888888886,
+      "mR_sample_sd": 0.14072563271736127
+    },
+    "C": {
+      "mR_mean": 89.20666666666666,
+      "mR_sample_sd": 0.11060440015358045
+    }
+  },
+  "paired_mR": [
+    {
+      "seed": 42,
+      "B_mR": 87.71999999999998,
+      "C_mR": 89.19333333333333,
+      "C_minus_B_mR_pp": 1.4733333333333434
+    },
+    {
+      "seed": 43,
+      "B_mR": 87.97999999999998,
+      "C_mR": 89.32333333333334,
+      "C_minus_B_mR_pp": 1.3433333333333621
+    },
+    {
+      "seed": 44,
+      "B_mR": 87.75666666666666,
+      "C_mR": 89.10333333333334,
+      "C_minus_B_mR_pp": 1.3466666666666782
+    }
+  ],
+  "top1_transitions_B_to_C": [
+    {
+      "seed": 42,
+      "direction": "I2T",
+      "queries": 1000,
+      "both_top1": 784,
+      "gained_top1": 55,
+      "lost_top1": 24,
+      "neither_top1": 137,
+      "net_gain": 31
+    },
+    {
+      "seed": 42,
+      "direction": "T2I",
+      "queries": 5000,
+      "both_top1": 3259,
+      "gained_top1": 199,
+      "lost_top1": 85,
+      "neither_top1": 1457,
+      "net_gain": 114
+    },
+    {
+      "seed": 43,
+      "direction": "I2T",
+      "queries": 1000,
+      "both_top1": 795,
+      "gained_top1": 52,
+      "lost_top1": 22,
+      "neither_top1": 131,
+      "net_gain": 30
+    },
+    {
+      "seed": 43,
+      "direction": "T2I",
+      "queries": 5000,
+      "both_top1": 3248,
+      "gained_top1": 192,
+      "lost_top1": 105,
+      "neither_top1": 1455,
+      "net_gain": 87
+    },
+    {
+      "seed": 44,
+      "direction": "I2T",
+      "queries": 1000,
+      "both_top1": 785,
+      "gained_top1": 54,
+      "lost_top1": 23,
+      "neither_top1": 138,
+      "net_gain": 31
+    },
+    {
+      "seed": 44,
+      "direction": "T2I",
+      "queries": 5000,
+      "both_top1": 3241,
+      "gained_top1": 191,
+      "lost_top1": 99,
+      "neither_top1": 1469,
+      "net_gain": 92
+    }
+  ],
+  "conditional_image_cluster_bootstrap": [
+    {
+      "contrast": "C_minus_B_seed42",
+      "point_estimate_pp": 1.4733333333333332,
+      "ci95_lower_pp": 1.1199166666666653,
+      "ci95_upper_pp": 1.8466666666666651,
+      "resamples": 10000,
+      "resampling_unit": "image with its five captions",
+      "rng_seed": 20261202,
+      "scope": "conditional on fixed saved checkpoints; excludes training-seed uncertainty"
+    },
+    {
+      "contrast": "C_minus_B_seed43",
+      "point_estimate_pp": 1.343333333333333,
+      "ci95_lower_pp": 0.9933333333333338,
+      "ci95_upper_pp": 1.6999999999999975,
+      "resamples": 10000,
+      "resampling_unit": "image with its five captions",
+      "rng_seed": 20261202,
+      "scope": "conditional on fixed saved checkpoints; excludes training-seed uncertainty"
+    },
+    {
+      "contrast": "C_minus_B_seed44",
+      "point_estimate_pp": 1.3466666666666665,
+      "ci95_lower_pp": 0.9733333333333333,
+      "ci95_upper_pp": 1.7299999999999993,
+      "resamples": 10000,
+      "resampling_unit": "image with its five captions",
+      "rng_seed": 20261202,
+      "scope": "conditional on fixed saved checkpoints; excludes training-seed uncertainty"
+    },
+    {
+      "contrast": "C_minus_B_seed_mean",
+      "point_estimate_pp": 1.3877777777777776,
+      "ci95_lower_pp": 1.074444444444443,
+      "ci95_upper_pp": 1.7088888888888853,
+      "resamples": 10000,
+      "resampling_unit": "image with its five captions",
+      "rng_seed": 20261202,
+      "scope": "conditional on fixed saved checkpoints; excludes training-seed uncertainty"
+    },
+    {
+      "contrast": "C_minus_A_seed_mean",
+      "point_estimate_pp": 5.08,
+      "ci95_lower_pp": 4.444444444444445,
+      "ci95_upper_pp": 5.741138888888891,
+      "resamples": 10000,
+      "resampling_unit": "image with its five captions",
+      "rng_seed": 20261202,
+      "scope": "conditional on fixed saved checkpoints; excludes training-seed uncertainty"
+    }
+  ],
+  "C_all_seeds_beyond_top10": {
+    "I2T": 4,
+    "T2I": 229
+  },
+  "checked_test_runs": 7,
+  "checked_training_epochs": 30,
+  "all_query_rows": 6000
+}

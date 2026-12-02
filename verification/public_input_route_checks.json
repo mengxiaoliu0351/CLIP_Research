@@ -1,0 +1,23 @@
+[
+  {
+    "source": "https://cs.stanford.edu/people/karpathy/deepimagesent/caption_datasets.zip",
+    "status": "downloaded_and_hash_verified",
+    "bytes": 38318553,
+    "sha256": "db779ee2c5df40c25ff0eebeca464f6124b620cc4a9398650aea71fd1b53d4af"
+  },
+  {
+    "source": "https://huggingface.co/api/models/openai/clip-vit-base-patch32?blobs=true",
+    "status": "upstream_weight_hash_verified",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "file": {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "c0c935a331cf52e21ce35cee6b9aaa411635bb7a",
+      "size": 605247071,
+      "lfs": {
+        "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+        "size": 605247071,
+        "pointerSize": 134
+      }
+    }
+  }
+]

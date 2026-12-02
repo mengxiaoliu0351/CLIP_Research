@@ -1,0 +1,6 @@
+﻿contrast,point_estimate_pp,ci95_lower_pp,ci95_upper_pp,resamples,resampling_unit,rng_seed,scope
+C_minus_B_seed42,1.4733333333333332,1.1199166666666653,1.8466666666666651,10000,image with its five captions,20261202,conditional on fixed saved checkpoints; excludes training-seed uncertainty
+C_minus_B_seed43,1.343333333333333,0.9933333333333338,1.6999999999999975,10000,image with its five captions,20261202,conditional on fixed saved checkpoints; excludes training-seed uncertainty
+C_minus_B_seed44,1.3466666666666665,0.9733333333333333,1.7299999999999993,10000,image with its five captions,20261202,conditional on fixed saved checkpoints; excludes training-seed uncertainty
+C_minus_B_seed_mean,1.3877777777777776,1.074444444444443,1.7088888888888853,10000,image with its five captions,20261202,conditional on fixed saved checkpoints; excludes training-seed uncertainty
+C_minus_A_seed_mean,5.08,4.444444444444445,5.741138888888891,10000,image with its five captions,20261202,conditional on fixed saved checkpoints; excludes training-seed uncertainty

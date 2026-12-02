@@ -14,10 +14,11 @@
     "Saved A/C seed42 query ranks reproduce full-gallery Recall and MedianRank.",
     "Parameter counts and theoretical MAC/FLOP arithmetic are consistent.",
     "Qualitative-case ground-truth ranks match saved final-test arrays.",
+    "Added exact-file duplicate disclosure and bounded perceptual-hash screen match saved audit records.",
     "All twelve references, labels, five figures, and six tables resolve; no overfull hbox.",
-    "Compiled PDF has letter pages, embedded fonts, no Type3 fonts, and author placeholders."
+    "Compiled PDF has letter pages, embedded fonts, no Type3 fonts, and complete author information."
   ],
   "scope": "Saved-evidence and compiled-document checks. No new training or test inference.",
-  "author_information": "Placeholders pending user confirmation.",
+  "author_information": "Mengxiao Liu; School of Artificial Intelligence, Shandong University; Jinan, China; 15646887208@163.com.",
   "build_engine": "Tectonic 0.17.0"
 }

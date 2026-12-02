@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "completed": [
+    "author_and_final_paper",
+    "six_historical_training_runs_and_30_epoch_records",
+    "A_B_C_controlled_final_tests",
+    "bidirectional_demos_with_failure_reference",
+    "exact_and_bounded_perceptual_data_audit",
+    "public_input_routes_and_dependencies",
+    "fresh_GPU_restore_validation_and_independent_rank_recomputation"
+  ],
+  "pending": [
+    "author_PPT_and_classroom_live_demonstration"
+  ],
+  "recording_required": false,
+  "fresh_validation_max_abs_difference": 0.0,
+  "known_limits": [
+    "Reorganized full training entry not rerun end-to-end in a fresh GPU session.",
+    "Original early training stdout incomplete; saved histories preserved.",
+    "Fresh validation reuses saved frozen image features and freshly encodes text.",
+    "Hash screening does not guarantee person/scene or pretraining-data isolation.",
+    "Full checkpoint/cache archive is in the offline course package, not this Git tree."
+  ]
+}

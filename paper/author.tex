@@ -1,6 +1,19 @@
-% Replace these fields after the author information is confirmed.
-\newcommand{\AuthorName}{Author Name}
-\newcommand{\AuthorDepartment}{Department or School}
-\newcommand{\AuthorInstitution}{University or Institution}
-\newcommand{\AuthorLocation}{City, Country}
-\newcommand{\AuthorEmail}{Email to be confirmed}
+% Author details supplied by the author on 2026-12-02.
+\newcommand{\AuthorName}{Mengxiao Liu}
+\newcommand{\AuthorDepartment}{School of Artificial Intelligence}
+\newcommand{\AuthorInstitution}{Shandong University}
+\newcommand{\AuthorLocation}{Jinan, China}
+\newcommand{\AuthorEmail}{15646887208@163.com}
+\ifdefined\pdfinfo
+\pdfinfo{
+  /Title (Text-Side Low-Rank Adaptation of CLIP for Flickr30k Retrieval)
+  /Author (Mengxiao Liu)
+  /Subject (Neural Networks and Deep Learning Course Project Report)
+}
+\else
+\AtBeginDvi{\special{pdf:docinfo <<
+  /Title (Text-Side Low-Rank Adaptation of CLIP for Flickr30k Retrieval)
+  /Author (Mengxiao Liu)
+  /Subject (Neural Networks and Deep Learning Course Project Report)
+>>}}
+\fi

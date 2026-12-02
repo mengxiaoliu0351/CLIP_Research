@@ -1,0 +1,8 @@
+{
+  "images": 31014,
+  "all_exact_and_perceptual_hashes_match_original_audit": true,
+  "near_duplicate_candidates": 0,
+  "validation": "Actual full command-line run on the public-source annotation and local raw photos.",
+  "new_training": false,
+  "new_model_inference": false
+}

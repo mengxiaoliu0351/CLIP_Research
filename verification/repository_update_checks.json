@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "date": "2026-12-02",
+  "base_commit": "da2bc8e6733c1b15a52d3fde6d3a3366790c9784",
+  "original_entry_notebooks_unchanged": [
+    "code/notebooks/01_experiment_record.ipynb",
+    "code/notebooks/02_train_from_scratch.ipynb",
+    "code/notebooks/03_restore_saved_results.ipynb"
+  ],
+  "two_downloaded_notebook_bytes_preserved": true,
+  "paper_pdf_and_manuscript_match_visually_inspected_delivery": true,
+  "saved_test_rank_arrays_independently_recomputed": 7,
+  "saved_training_epochs_preserved": 30,
+  "code_entry_checks": "passed",
+  "fresh_output_schema_hash_rank_environment_checks": "passed",
+  "paper_saved_data_pdf_author_and_compile_log_checks": "passed",
+  "removed_old_tracked_files": 26,
+  "reference_audit_preserved_under": "verification/references/",
+  "scope": "Repository integration and actual-output checks; no new model execution during repository update.",
+  "fresh_validation_origin": "User-executed Kaggle Tesla T4 session on 2026-12-02, actual files preserved.",
+  "large_artifact_policy": "Original checkpoint/cache ZIP remains in offline course submission, not this Git tree.",
+  "relative_document_links_checked": 50,
+  "relative_document_links_missing": 0
+}

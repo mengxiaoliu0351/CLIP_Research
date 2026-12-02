@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-02",
+  "requirement_source_sha256": "3b85a4553bb487b49edfb4753f1da81804abfb7c8cdb2169ce3a9a4b1bc06cc7",
+  "split_counts": {
+    "train": 29000,
+    "val": 1014,
+    "test": 1000
+  },
+  "image_ids_disjoint": true,
+  "filenames_disjoint": true,
+  "files_sha256_checked": 31014,
+  "image_bytes_checked": 4312624709,
+  "missing_images": [],
+  "identical_file_duplicate_groups": 1,
+  "cross_split_identical_file_groups": 0,
+  "cross_split_identical_files": [],
+  "all_identical_file_duplicate_groups": [
+    [
+      {
+        "image_id": "8920",
+        "filename": "2851198725.jpg",
+        "split": "train",
+        "bytes": 206865,
+        "sha256": "7ef81daf8301f6a76888ffcacc1d3100df6a66f8a8defecee6fb566011f4afdb"
+      },
+      {
+        "image_id": "10473",
+        "filename": "3050606344.jpg",
+        "split": "train",
+        "bytes": 206865,
+        "sha256": "7ef81daf8301f6a76888ffcacc1d3100df6a66f8a8defecee6fb566011f4afdb"
+      }
+    ]
+  ],
+  "duplicate_training_pair_sampling_audit": {
+    "order": "Filename lexical order, matching train TSV and original train_records construction.",
+    "shared_B_C_plans": "3 seeds × 5 epochs; batch size 64.",
+    "same_batch_occurrences": 0,
+    "plan_positions": [
+      {
+        "seed": 42,
+        "epoch": 1,
+        "positions": [
+          20325,
+          24727
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 42,
+        "epoch": 2,
+        "positions": [
+          5211,
+          12062
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 42,
+        "epoch": 3,
+        "positions": [
+          578,
+          15304
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 42,
+        "epoch": 4,
+        "positions": [
+          19910,
+          21454
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 42,
+        "epoch": 5,
+        "positions": [
+          24839,
+          53
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 43,
+        "epoch": 1,
+        "positions": [
+          28055,
+          1379
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 43,
+        "epoch": 2,
+        "positions": [
+          9659,
+          26908
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 43,
+        "epoch": 3,
+        "positions": [
+          27495,
+          7480
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 43,
+        "epoch": 4,
+        "positions": [
+          7244,
+          7377
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 43,
+        "epoch": 5,
+        "positions": [
+          21762,
+          24660
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 44,
+        "epoch": 1,
+        "positions": [
+          4822,
+          20310
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 44,
+        "epoch": 2,
+        "positions": [
+          18638,
+          23753
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 44,
+        "epoch": 3,
+        "positions": [
+          17127,
+          5079
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 44,
+        "epoch": 4,
+        "positions": [
+          2350,
+          18343
+        ],
+        "same_batch": false
+      },
+      {
+        "seed": 44,
+        "epoch": 5,
+        "positions": [
+          1445,
+          28637
+        ],
+        "same_batch": false
+      }
+    ],
+    "limit": "No same-batch collision for this exact duplicate pair in saved plans; no general exclusion of perceptual duplicates."
+  },
+  "scope_limit": "SHA256 detects byte-identical JPEGs only; visual near-duplicates, shared people/scenes and CLIP pretraining overlap are not excluded."
+}

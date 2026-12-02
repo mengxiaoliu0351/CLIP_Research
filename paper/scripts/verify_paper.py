@@ -109,6 +109,19 @@ def main():
             assert case['models'][name][field] == expected
     checks.append('Qualitative-case ground-truth ranks match saved final-test arrays.')
 
+    integrity = read_json('data_integrity_audit.json')
+    assert integrity['files_sha256_checked'] == 31014 and not integrity['missing_images']
+    assert integrity['cross_split_identical_file_groups'] == 0
+    identical = integrity['all_identical_file_duplicate_groups']
+    assert len(identical) == 1
+    assert {r['filename'] for r in identical[0]} == {'2851198725.jpg', '3050606344.jpg'}
+    assert {r['split'] for r in identical[0]} == {'train'}
+    assert integrity['duplicate_training_pair_sampling_audit']['same_batch_occurrences'] == 0
+    near = read_json('near_duplicate_screen.json')
+    assert near['images'] == 31014 and near['candidate_count'] == 0
+    assert near['cross_split_pairs_compared'] == 59420000
+    checks.append('Added exact-file duplicate disclosure and bounded perceptual-hash screen match saved audit records.')
+
     tex = (ROOT / 'main.tex').read_text(encoding='utf-8')
     bib = (ROOT / 'references.bib').read_text(encoding='utf-8')
     keys = set(re.findall(r'@\w+\s*\{\s*([^,]+),', bib))
@@ -135,17 +148,20 @@ def main():
         assert not any(font[2] == 'Type3' for font in fonts)
         assert all(pdf.extract_font(font[0])[3] for font in fonts if font[0] > 0)
         text = unicodedata.normalize('NFKC', '\n'.join(page.get_text() for page in pdf))
-        assert 'Author Name' in text and 'Email to be confirmed' in text
+        assert 'Author Name' not in text and 'Email to be confirmed' not in text
+        for field in ('Mengxiao Liu', 'School of Artificial Intelligence',
+                      'Shandong University', 'Jinan, China', '15646887208@163.com'):
+            assert field in text, f'Missing author field: {field}'
         for token in ('89.21', '458,752', '31,014', '31,783', '1.3878'):
             assert token in text, token
-    checks.append('Compiled PDF has letter pages, embedded fonts, no Type3 fonts, and author placeholders.')
+    checks.append('Compiled PDF has letter pages, embedded fonts, no Type3 fonts, and complete author information.')
 
     report = {
         'status': 'passed', 'page_count': page_count, 'figures': 5, 'tables': 6,
         'references': 12, 'training_runs': 6, 'training_epochs': 30,
         'test_records': 7, 'checks': checks,
         'scope': 'Saved-evidence and compiled-document checks. No new training or test inference.',
-        'author_information': 'Placeholders pending user confirmation.',
+        'author_information': 'Mengxiao Liu; School of Artificial Intelligence, Shandong University; Jinan, China; 15646887208@163.com.',
         'build_engine': 'Tectonic 0.17.0',
     }
     (ROOT / 'verification_report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')

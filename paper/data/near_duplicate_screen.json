@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "images": 31014,
+  "method": "EXIF orientation, grayscale 32x32 Lanczos, orthonormal 2D DCT, top-left 8x8 including DC, median threshold, 64-bit Hamming distance <=6.",
+  "comparisons": "All val-train, test-train and test-val pairs; no within-split screening in this stage.",
+  "candidate_count": 0,
+  "candidates_by_split_pair": {},
+  "pairs": [],
+  "limits": "Perceptual-hash proximity nominates candidates. It does not establish duplicate content, shared identity/scene, or absence of all near-duplicates. No split, checkpoint, gallery or reported test result is changed.",
+  "cross_split_pairs_compared": 59420000
+}

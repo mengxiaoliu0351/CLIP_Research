@@ -1,0 +1,17 @@
+{
+  "scope": "Input identities, annotation mapping and image presence; no training/inference.",
+  "checks": [
+    "Annotation hash, split counts, IDs, filenames, five captions/image and all image paths match.",
+    "All eight model/config/tokenizer files match the fixed upstream revision and used input hashes.",
+    "Original experiment archive SHA256 matches."
+  ],
+  "split_counts": {
+    "train": 29000,
+    "test": 1000,
+    "val": 1014
+  },
+  "caption_count": 155070,
+  "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "model_files_verified": 8,
+  "status": "passed"
+}
